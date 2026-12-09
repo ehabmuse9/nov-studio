@@ -1,0 +1,6 @@
+{
+  "name": "NOVEL STUDIO",
+  "description": "مساحة عمل إنتاجية بالذكاء الاصطناعي لإدارة وتنفيذ إنتاج فيديوهات السرد الروائي العربي من القصة حتى حزمة الإنتاج النهائية.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
